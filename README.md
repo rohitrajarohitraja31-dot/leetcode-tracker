@@ -1,2 +1,2 @@
-# {{Name}}'s Leetcode Tracker
-![](https://leetcard.jacoblin.cool/{{your_username}})
+# Rohit Raja P A's Leetcode Tracker
+![](https://leetcard.jacoblin.cool/RohitRaja45)
